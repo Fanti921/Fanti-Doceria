@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doceria</title>
+
+    <style>
+        body {
+            font-family: "Rubik", sans-serif !important;
+            margin: 0;
+            background-color: #e5dbd0;
+            background-image: url(/img/Img.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        /* HEADER */
+        .header {
+            font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+            background-color: #aa9985;
+            color: #482316;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .links a {
+            text-decoration: none;
+            color: #482316;
+            font-weight: bold;
+        }
+
+        .links a:hover {
+            color: white;
+        }
+
+        /* CARDS */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .content-cards-produto {
+            width: 200px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            text-align: center;
+            padding: 10px;
+        }
+
+        .content-cards-produto img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .body-card-produto h3 {
+            margin: 10px 0 5px 0;
+        }
+
+        .body-card-produto span {
+            text-decoration: line-through;
+            color: grey;
+            font-size: 14px;
+        }
+
+        .body-card-produto label {
+            color: orange;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .body-card-produto button {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .body-card-produto button:hover {
+            background-color: #218838;
+        }
+
+        /* FOOTER */
+        .footer {
+            font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+            background-color: #aa9985;
+            color: #482316;
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Doceria Delícias</h1>
+
+        <nav>
+            <ul class="links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="Pagina_2.html">Página 2</a></li>
+                <li><a href="Pagina_3.html">Página 3</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 style="text-align:center;">Bem-vindos à Doceria</h2>
+
+        <div class="container">
+
+            <section class="content-cards-produto">
+                <img src="/img/Bolo.png" alt="Imagem do produto">
+                <div class="body-card-produto">
+                    <h3>Bolo de Chocolate</h3>
+                    <p><span>R$ 15,00</span> <label>R$ 9,99</label></p>
+                    <button type="button">Comprar</button>
+                </div>
+            </section>
+
+            <section class="content-cards-produto">
+                <img src="/img/Bomba.png" alt="Imagem do produto">
+                <div class="body-card-produto">
+                    <h3>Bomba Doce</h3>
+                    <p><span>R$ 17,00</span> <label>R$ 11,99</label></p>
+                    <button type="button">Comprar</button>
+                </div>
+            </section>
+
+            <section class="content-cards-produto">
+                <img src="/img/Limão.png" alt="Imagem do produto">
+                <div class="body-card-produto">
+                    <h3>Torta de Limão</h3>
+                    <p><span>R$ 6,00</span> <label>R$ 4,99</label></p>
+                    <button type="button">Comprar</button>
+                </div>
+            </section>
+
+            <section class="content-cards-produto">
+                <img src="/img/Croissant.png" alt="Imagem do produto">
+                <div class="body-card-produto">
+                    <h3>Croissant</h3>
+                    <p><span>R$ 7,00</span> <label>R$ 5,99</label></p>
+                    <button type="button">Comprar</button>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>2025 Doceria Delícias</p>
+        <p>Atendimento: (0800) 000-000</p>
+        <p>Desenvolvido por: Fanti</p>
+    </footer>
+
+</body>
+</html>

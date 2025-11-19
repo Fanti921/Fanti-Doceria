@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doceria</title>
+    <style>
+         body {
+          font-family: "Rubik", sans-serif !important;
+          margin: 10;
+          background-color:#e5dbd0;
+          background-image:url(/img/Img.png);/*caminho da sua imagem*/
+          background-size:cover;/*faz a imagem cobria a tela inteira*/
+          background-repeat:no-repeat;/*evita repetir a imagem*/
+          background-position:center ;/*centraliza a imagem*/
+        }
+          /* CARDS ESTILO */
+        .content-cards-produto {
+            width: 200px;  /* Largura do card */
+            background-color: white; /* Fundo branco */
+            border-radius: 10px; /*Bordas arredondadas */
+            box-shadow: 0 2px 8px rgba(0, 0, 0,0.2); /*Sombra leve*/
+            text-align: center; /*Centraliza texto e imagem*/
+            padding: 10px; /*espaço interno*/
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px auto; /*espaço fora do card*/
+        }
+        .content-cards-produto img{
+            width: 100%; /* ocupa toda a largura do card */
+            border-radius: 10px;/* deixa as imagens com Bordas arredondadas */
+        }
+        .body-card-produto h3{
+            margin: 10px 0 5px 0; /* espaço em cima e abaixo do titulo */
+        }
+        .body-card-produto span{ 
+            text-decoration: line-through; /*Risca o preço antigo*/
+            color: grey; /*cor cinza*/    
+            font-size: 14px; /*tamanho da fonte*/
+        }
+         .body-card-produto label{
+          color: orange; /*cor do preço novo*/
+          font-weight: bold; /*Deixa em negrito*/
+          font-size: 16px; /*tamanho da fonte*/
+        }
+          .body-card-produto button{
+            background-color: green;
+            color: white;
+            border: none; /*sem bordas*/
+            padding: 8px 20px; /*tamanho interno*/
+            border-radius: 6px; /*cantos arredondados*/
+            cursor: pointer; /*cursor maozinha*/
+            margin-top: 10px; /*espaço em cima do botão*/
+        }
+           .body-card-produto button:hover {
+            background-color: #218838; /*verde mais escuro no haver*/
+        }
+            .container {
+              display: flex; /*ativa o modo flexbox*/
+              justify-content: center; /*centraliza o card no meio*/
+              gap: 20px; /*espaço entre os cards*/
+              flex-wrap: wrap; /*faz quebrar linha se falta espaço*/
+        }
+            /*FIM DO CARD*/
+
+        .links {
+         text-align:right;
+         justify-content:right;
+         display:flex;/*coloca todo mundo na mesma linha */
+         gap: 25px; /* espaço entre as imagens*/
+         margin: -1%;
+         padding: 30px; /* espaço interno*/
+     
+        }
+         .header {
+             font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color:#aa9985; /*cor do fundo*/
+            color:#482316; /*cor do texto*/
+            text-align:center; /*centraliza o texto */
+            padding: 5px; /* espaço interno*/
+            margin: -1%;
+            display: flex;/*coloca todo mundo na mesma linha */
+            gap: 850px; 
+        }
+        .footer{
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color:#aa9985; /*cor do fundo*/
+            color:#482316; /*cor do texto*/
+            text-align:center; /*centraliza o texto */
+            padding: 20px; /* espaço interno*/
+            margin: -1%;
+            display: flex;/*coloca todo mundo na mesma linha */
+            gap: 390px; 
+            margin-top:100px;
+        }
+        .footer_c{
+            text-align: left;
+        }
+        .footer_F{
+             text-align:right;
+        }
+       .button{
+         margin-left: 120px ; /* empurra o elemento pra direita */
+         margin-right: ;/* empurra o elemento pra esquerda */
+         margin-top: 5px;/* empurra pra baixo*/
+         margin-bottom:;/* empurra pra cima*/
+         width: 100px;
+         height: 40px ;
+         border-radius: 10px; /*arredonda as bordas */
+         border: none; /* remove a borda padrão */
+       }
+       .text_bolo{ 
+        margin-left:100px; /* empurra o elemento pra direita */
+         margin-right:;/* empurra o elemento pra esquerda */
+         margin-top:;/* empurra pra baixo*/
+         margin-bottom:;/* empurra pra cima*/
+       }
+       .text_cup{
+        margin-left:398px; /* empurra o elemento pra direita */
+         margin-right:;/* empurra o elemento pra esquerda */
+         margin-top:;/* empurra pra baixo*/
+         margin-bottom:;/* empurra pra cima*/
+       }
+       .text_mo{
+         margin-left:1123px; /* empurra o elemento pra direita */
+         margin-right:;/* empurra o elemento pra esquerda */
+         margin-top:;/* empurra pra baixo*/
+         margin-bottom:10px;/* empurra pra cima*/
+       }
+       .receitas{
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+       } 
+     
+    </style>
+</head>
+<body>
+    <header class="header">
+    <h1>Doceria Delicias</h1>
+       <nav>
+            <ul class="links">
+                <a href="index.html">Inicio</a>
+                <a href="Pagina_2.html">Pagina 2</a>
+                <a href="Pagina_3.html">Pagina 3</a>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+      <h2 align="center">Bem Vindos á Doceria</h2>
+
+<div class="container">
+
+        <section class="content-cards-produto">
+              <div class="card-produto">
+               <img src="/img/Pão de Mel.png" alt="Imagem do produto">
+                <div class="body-card-produto">
+                  <h3>Pão de Mel</h3>
+                    <p>
+                     <span>R$ 15,00</span>
+                     <label>R$ 9,99</label>
+                    </p>
+                         <button type="button">Comprar</button>
+                    </div>
+               </div>
+        </section>
+
+        <section class="content-cards-produto">
+              <div class="card-produto">
+               <img src="/img/macaroms.png" alt="Imagem do produto">
+                <div class="body-card-produto">
+                  <h3>Macaron</h3>
+                    <p>
+                     <span>R$ 17,00</span>
+                     <label>R$ 11,99</label>
+                    </p>
+                         <button type="button">Comprar</button>
+                    </div>
+               </div>
+        </section>
+
+        <section class="content-cards-produto">
+              <div class="card-produto">
+               <img src="img/cokie.png" alt="Imagem do produto">
+                <div class="body-card-produto">
+                  <h3>Biscoitos</h3>
+                    <p>
+                     <span>R$ 6,00</span>
+                     <label>R$ 4,99</label>
+                    </p>
+                         <button type="button">Comprar</button>
+                    </div>
+               </div>
+        </section>
+
+        <section class="content-cards-produto">
+              <div class="card-produto">
+               <img src="/img/bolo 2.png" alt="Imagem do produto">
+                <div class="body-card-produto">
+                  <h3>Bolo de Chocolate</h3>
+                    <p>
+                     <span>R$ 7,00</span>
+                     <label>R$ 5,99</label>
+                    </p>
+                         <button type="button">Comprar</button>
+                    </div>
+               </div>
+        </section>
+   </main>
+
+      <footer class="footer">
+       <p>2025 Doceria Delicias</p>
+       <p class="footer_c">Atendimento: (0800) 000-000</p>
+       <p class="footer_F">Desenvolvido por: Fanti</p>      
+      </footer>
+ </body>
+</html>
